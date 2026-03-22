@@ -1,16 +1,77 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Ayush Kumar Singh</h1>
+<h3 align="center">🚀 B.Tech CSE (ML) Student | 💻 Full Stack Developer</h3>
 
-<!--
-**ayushsingh1406/ayushsingh1406** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 🧠 About Me
+- 🎓 B.Tech Computer Science Engineering (ML Specialization)
+- 💡 Passionate about **building impactful tech + solving real-world problems**
+- ⚡ Currently focused on **Full Stack Development + Machine Learning**
+- 📈 Constantly working on becoming the **best version of myself**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🔥 What I’m Working On
+- 💻 Full Stack Projects (MERN / Web Apps)
+- 🤖 Machine Learning Models & Real-world Applications
+- 🌐 Building a strong developer portfolio
+
+---
+
+## 🛠️ Tech Stack
+
+### 💻 Languages
+- C++
+- JavaScript
+- Python
+- Java
+
+### 🌐 Web Development
+- HTML | CSS | JavaScript
+- React.js
+- Django
+
+### 🧠 Machine Learning
+- Python
+- NumPy | Pandas
+- Scikit-learn
+
+### ⚙️ Tools & Technologies
+- Git & GitHub
+- VS Code
+- Linux (Basics)
+
+---
+
+## 📊 GitHub Stats
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_USERNAME&theme=tokyonight" />
+</p>
+
+---
+
+## 🎯 Goals
+- 🔥 Become a top-tier Full Stack Developer
+- 🤖 Build advanced AI/ML systems
+- 🌍 Create impactful products that solve real problems
+
+---
+
+## 📫 Connect With Me
+- 💼 LinkedIn: https://www.linkedin.com/in/ayushsingh1406/
+- 📧 Email: ayushsingh1406p@gmail.com
+- 🌐 Portfolio: https://ayushksingh.vercel.app/
+
+---
+
+## ⚡ Quote I Live By
+> "Build. Improve. Repeat. No shortcuts."
+
+---
+
+⭐ If you like my work, consider giving a star to my repositories!
